@@ -13,7 +13,7 @@ dist-ssr
 *.local
 
 # Duplicate source assets (served cleanly from public/attachments/)
-Attachments/
+/Attachments/
 
 # Editor directories and files
 .vscode/*
